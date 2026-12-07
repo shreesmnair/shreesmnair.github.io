@@ -118,7 +118,12 @@ ${c.site.plausibleDomain ? `<script defer data-domain="${esc(c.site.plausibleDom
   <p class="badge">Personal hobby</p>
   <h2>${esc(c.lab.title)}</h2>
   <p class="lead">${esc(c.lab.intro)}</p>
-  <ul class="lab">${c.lab.items.map((i) => `<li>${esc(i.text)}${i.tag ? ` <span class="tag">(${esc(i.tag)})</span>` : ""}</li>`).join("")}</ul>
+  <div class="lab-groups">${c.lab.groups.map((g) => `
+    <div><h3 class="group">${esc(g.title)}</h3>
+    <ul class="lab">${g.items.map((i) => `<li>${esc(i.text)}${i.tag ? ` <span class="tag">(${esc(i.tag)})</span>` : ""}</li>`).join("")}</ul></div>`).join("")}
+  </div>
+  <h3 class="group">Tools</h3>
+  <ul class="chips">${c.lab.tools.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
 </div></section>
 
 <section id="contact" class="fade"><div class="wrap">

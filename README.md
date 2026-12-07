@@ -28,7 +28,8 @@ npm run preview        # builds, then serves http://localhost:4321
 - `stats`: the number strip under the hero.
 - `experience`: newest first; shown as the timeline.
 - `projects[].stat`: the highlighted number on a card; leave `""` for none.
-- `lab.items[].tag`: `"in progress"`, `"planned"` or `""`.
+- `lab.groups[].items[].tag`: `"in progress"`, `"planned"` or `""`. `lab.tools`: the chips under the Lab.
+- `experience[].summary` shows by default; `experience[].details` (a list) sits behind "More details". An empty list hides the button.
 - `contact.showPhone`: set to `true` and fill `contact.phone` to show a phone number.
 - `contact.emailUser` / `emailDomain`: the address is split so it never sits whole in the HTML; the page shows it only when a visitor clicks "Show email address".
 - `site.url`: the live address (used for canonical, Open Graph, sitemap). Change it when you add a custom domain.

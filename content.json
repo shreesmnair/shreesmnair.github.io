@@ -117,17 +117,98 @@
     { "group": "Software & AI", "items": ["Python", "SQL", "Claude", "AI agents", "Linux"] }
   ],
   "lab": {
-    "title": "Home Automation, SCADA & AI Lab",
-    "intro": "Personal hobby lab for learning and experimenting with home automation, controls and AI.",
-    "items": [
-      { "text": "Whole-home SCADA on Raspberry Pi 5 with MQTT: water tank and pump control, electrical distribution monitoring, energy optimisation", "tag": "" },
-      { "text": "Distributed Raspberry Pi edge nodes near field devices to cut cabling", "tag": "" },
-      { "text": "Solar inverter and battery monitoring over RS485/Modbus in Home Assistant", "tag": "" },
-      { "text": "CCTV, security and a self-built home network with PoE, managed switches and NAS", "tag": "" },
-      { "text": "Home controls, climate and aquarium controls", "tag": "in progress" },
-      { "text": "Multi-agent Python automations and a personal AI assistant built with Claude", "tag": "" },
-      { "text": "Site applications for design, construction and commissioning tracking", "tag": "" },
-      { "text": "Self-hosted open-weight LLMs", "tag": "planned" }
+    "title": "Home Automation & AI Home Lab",
+    "intro": "Personal hobby lab for learning and experimenting with home automation, controls and AI, built and run on Raspberry Pi and self-hosted infrastructure.",
+    "groups": [
+      {
+        "title": "Home SCADA & controls",
+        "items": [
+          {
+            "text": "Whole-home SCADA on Raspberry Pi 5 with an MQTT architecture: water tank and pump control, electrical distribution monitoring, energy optimisation, alarms and dashboards",
+            "tag": ""
+          },
+          {
+            "text": "Distributed cluster of Raspberry Pi edge nodes placed near field devices, linked over the network, to cut long field cabling and simplify expansion",
+            "tag": ""
+          },
+          {
+            "text": "Solar inverter and battery monitoring over RS485/Modbus in Home Assistant, with energy usage and load optimisation",
+            "tag": ""
+          },
+          {
+            "text": "Home controls for lighting, appliances and scheduled automations",
+            "tag": ""
+          },
+          {
+            "text": "Climate control: temperature and humidity monitoring with automated cooling and ventilation",
+            "tag": ""
+          },
+          {
+            "text": "Aquarium controls for a large planted tank: lighting schedules, CO2, filtration and water-parameter monitoring",
+            "tag": "in progress"
+          },
+          {
+            "text": "Mobile control app for the home SCADA",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "title": "Security & network",
+        "items": [
+          {
+            "text": "CCTV and security: IP cameras on PoE, recording to NAS, remote viewing and motion alerts",
+            "tag": ""
+          },
+          {
+            "text": "Self-built home network with managed switches, VLANs, PoE access points and NAS storage",
+            "tag": ""
+          },
+          {
+            "text": "Private NAS build for family cloud storage",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "title": "AI & software",
+        "items": [
+          {
+            "text": "Multi-agent Python automations built with Claude for research, study and documentation",
+            "tag": ""
+          },
+          {
+            "text": "Self-hosted open-weight LLMs for local, private AI experiments",
+            "tag": "planned"
+          },
+          {
+            "text": "Personal AI assistant app: tasks, documents, reminders and more",
+            "tag": ""
+          },
+          {
+            "text": "Site applications for design, construction and commissioning: design review and submittal tracking, installation QA/QC checklists, test and commissioning records, punch lists and progress dashboards",
+            "tag": ""
+          },
+          {
+            "text": "Other personal apps: family document vault, learning and reading apps",
+            "tag": ""
+          },
+          {
+            "text": "Data analytics and dashboards in Python and SQL",
+            "tag": ""
+          }
+        ]
+      }
+    ],
+    "tools": [
+      "Raspberry Pi",
+      "Python",
+      "MQTT",
+      "Modbus/RS485",
+      "Home Assistant",
+      "Linux",
+      "Claude",
+      "Omada networking"
     ]
   },
   "contact": {

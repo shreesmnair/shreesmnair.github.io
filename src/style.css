@@ -98,3 +98,5 @@ footer{padding:2rem 0;font-size:.9rem;color:var(--muted);border-top:1px solid va
 .js .fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .js .fade.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .fade{opacity:1;transform:none;transition:none}.timeline details::details-content{transition:none}}
+.lab-groups{display:grid;gap:0 2.5rem}
+@media (min-width:1000px){.lab-groups{grid-template-columns:repeat(3,1fr)}.lab-groups .lab{padding-left:1.1rem}}
