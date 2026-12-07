@@ -1,0 +1,110 @@
+{
+  "site": {
+    "url": "https://shreesmnair.github.io/",
+    "title": "Shree Shankar Malamal | Controls, SCADA & Systems Integration Leader",
+    "description": "Controls, SCADA and systems integration leader with 17 years across hyperscale data centers, metro rail and industrial plants: design to commissioning and handover.",
+    "plausibleDomain": ""
+  },
+  "hero": {
+    "name": "Shree Shankar Malamal",
+    "headline": "Controls, SCADA & Systems Integration Leader | 17 Yrs | Data Centers, Rail & Industrial | BMS · EPMS · OCC · PLC/DCS | Design to Commissioning & Handover",
+    "value": "I make sure mission-critical control systems are designed the way they will be built, tested and operated.",
+    "status": "Available at short notice · Open to roles globally, including relocation and visa-sponsored roles"
+  },
+  "stats": [
+    { "value": "17", "label": "years in controls & SCADA" },
+    { "value": "39", "label": "metro stations integrated" },
+    { "value": "240", "label": "RTUs upgraded across 40 live sites, zero downtime" },
+    { "value": "150,000+", "label": "I/Os commissioned" },
+    { "value": "12+", "label": "subsystems integrated" },
+    { "value": "200+", "label": "defects closed through launch" }
+  ],
+  "about": "Controls, SCADA and systems integration leader with 17 years across hyperscale data centers, metro rail and power and process plants, covering the full lifecycle: design reviews, sequences of operation, QA/QC, integration, interfaces, V&V, FAT, SAT, Level 1–5 commissioning, IST and handover. 10 years in the GCC.",
+  "education": "B.Sc. Instrumentation Science, NSS College Nemmara (University of Calicut), 2009",
+  "languages": "English, Hindi, Malayalam, Tamil, Telugu",
+  "interests": "Electronics tinkering, scuba diving (PADI Advanced Open Water), chess, off-road driving",
+  "experience": [
+    {
+      "role": "Systems Manager – Controls, ELV, Radio & Security",
+      "company": "Omniva",
+      "place": "Remote",
+      "dates": "Jan 2024 – 2026",
+      "text": "Client-side technical authority on a confidential hyperscale data center: BMS/BAS and chilled water plant controls, data center liquid cooling (DCLC) controls design, EPMS and HV/LV power monitoring, SCADA/CMS, fire, security and OT networks. Built the quality and commissioning framework, designed the central operations control room, supported the company's US team."
+    },
+    {
+      "role": "Systems Lead SCADA – IVVQ and T&C (joined as System Engineer – SCADA)",
+      "company": "Thales (rail business now Hitachi Rail)",
+      "place": "Doha, Qatar",
+      "dates": "Feb 2017 – Dec 2023",
+      "text": "Doha Metro Phase 1: 3 lines, 39 stations, 4 depots, main and emergency control centres. SCADA Design Authority responsibilities; led SCADA IVVQ and T&C; integrated 12+ subsystems (signalling, rolling stock, traction power, telecom, PSD, TVS, BACS); 200+ defects closed through the 2019 passenger launch; zero-downtime upgrade of 240 RTUs across 40 live sites; global JIRA product owner for SCADAsoft and P-RTU."
+    },
+    {
+      "role": "Senior Associate – Engineering (Design & Engineering Manager)",
+      "company": "Larsen & Toubro",
+      "place": "Doha",
+      "dates": "Sep 2016 – Feb 2017",
+      "text": "Designed and developed the Doha Metro station BMS/BACS; led interfaces, integration and client design reviews."
+    },
+    {
+      "role": "Project Manager · Engineering Manager – Hyderabad Metro Control & Automation Systems",
+      "company": "Paryana Automation",
+      "place": "Hyderabad, India",
+      "dates": "Jan 2014 – Aug 2016",
+      "text": "SCADA, PLC and DCS for 28 stations and 2 depots; Bombay Stock Exchange data center upgrade; substation automation; premium retail chain building systems from design to handover."
+    },
+    {
+      "role": "Senior Project Engineer",
+      "company": "Microverse Automation",
+      "place": "Pune, India",
+      "dates": "Jun 2009 – Dec 2013",
+      "text": "Commissioned SCADA and DCS for 150,000+ I/Os at a national heavy water and power plant; automation for oil and gas, power, fertiliser, sugar, edible oil and tyre plants."
+    },
+    {
+      "role": "Trainee Engineer",
+      "company": "TPC Honeywell Automation Solutions",
+      "place": "Pune",
+      "dates": "Jan – Jun 2009",
+      "text": "SCADA development team; PLC and DCS programming; FAT and SAT with the client."
+    }
+  ],
+  "projects": [
+    { "title": "Hyperscale Data Center (confidential)", "stat": "", "text": "Controls, BMS, EPMS, DCLC, SCADA, ELV and security, from design to handover." },
+    { "title": "Doha Metro Phase 1", "stat": "39 stations · 240 RTUs", "text": "OCC/ECC SCADA, integration, V&V, T&C, launch and live upgrades." },
+    { "title": "Hyderabad Metro", "stat": "28 stations · 2 depots", "text": "OCC, depot and station SCADA, PLC and DCS." },
+    { "title": "Manuguru Heavy Water & Power Plant", "stat": "150,000+ I/Os", "text": "SCADA/DCS for 150,000+ I/Os, turbine, generator and compressor controls." },
+    { "title": "Bombay Stock Exchange Data Center", "stat": "", "text": "Upgrade and support." }
+  ],
+  "skills": [
+    { "group": "Systems", "items": ["SCADA", "BMS/BAS", "EPMS", "CMS", "OCC", "PLC/DCS", "Fire & Security", "ELV", "Telecom interfaces"] },
+    { "group": "Lifecycle", "items": ["Design reviews", "Systems integration", "Interface management", "V&V", "FAT/SAT", "Level 1–5 commissioning", "IST", "Handover"] },
+    { "group": "Protocols & standards", "items": ["BACnet", "Modbus", "OPC UA", "MQTT", "EtherNet/IP", "IEC 61850", "IEC 60870-5-104", "EN 50126/50128/50129", "ISA/IEC 62443"] },
+    { "group": "Platforms", "items": ["Ignition", "Schneider EBO", "AVEVA", "Honeywell Experion", "Thales SCADAsoft", "Siemens", "Rockwell", "Mitsubishi", "Omron", "IBM DOORS", "Revit", "Navisworks", "AutoCAD"] },
+    { "group": "Software & AI", "items": ["Python", "SQL", "Claude", "AI agents", "Linux"] }
+  ],
+  "lab": {
+    "title": "Home Automation, SCADA & AI Lab",
+    "intro": "Personal hobby lab for learning and experimenting with home automation, controls and AI.",
+    "items": [
+      { "text": "Whole-home SCADA on Raspberry Pi 5 with MQTT: water tank and pump control, electrical distribution monitoring, energy optimisation", "tag": "" },
+      { "text": "Distributed Raspberry Pi edge nodes near field devices to cut cabling", "tag": "" },
+      { "text": "Solar inverter and battery monitoring over RS485/Modbus in Home Assistant", "tag": "" },
+      { "text": "CCTV, security and a self-built home network with PoE, managed switches and NAS", "tag": "" },
+      { "text": "Home controls, climate and aquarium controls", "tag": "in progress" },
+      { "text": "Multi-agent Python automations and a personal AI assistant built with Claude", "tag": "" },
+      { "text": "Site applications for design, construction and commissioning tracking", "tag": "" },
+      { "text": "Self-hosted open-weight LLMs", "tag": "planned" }
+    ]
+  },
+  "contact": {
+    "linkedin": "https://www.linkedin.com/in/shree-shankar-malamal/",
+    "emailUser": "shree.smnair",
+    "emailDomain": "gmail.com",
+    "showPhone": false,
+    "phone": ""
+  },
+  "resumes": [
+    { "label": "Data Center", "file": "resumes/data-center.pdf" },
+    { "label": "Rail", "file": "resumes/rail.pdf" },
+    { "label": "SCADA & Controls", "file": "resumes/scada-controls.pdf" }
+  ]
+}

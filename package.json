@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-site",
+  "description": "Shree Shankar Malamal portfolio site",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "npm run build && python3 -m http.server 4321 -d dist"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.1"
+  },
+  "private": true
+}
