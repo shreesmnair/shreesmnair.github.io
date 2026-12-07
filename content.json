@@ -13,7 +13,7 @@
   },
   "stats": [
     { "value": "17", "label": "years in controls & SCADA" },
-    { "value": "39", "label": "metro stations integrated" },
+    { "value": "67 + 6", "label": "metro stations + depots (Doha & Hyderabad)" },
     { "value": "240", "label": "RTUs upgraded across 40 live sites, zero downtime" },
     { "value": "150,000+", "label": "I/Os commissioned on a single plant" },
     { "value": "12+", "label": "subsystems integrated" },
