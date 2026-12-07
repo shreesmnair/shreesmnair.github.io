@@ -28,50 +28,85 @@
       "role": "Systems Manager – Controls, ELV, Radio & Security",
       "company": "Omniva",
       "place": "Remote",
-      "dates": "Jan 2024 – 2026",
-      "text": "Client-side technical authority on a confidential hyperscale data center: BMS/BAS and chilled water plant controls, data center liquid cooling (DCLC) controls design, EPMS and HV/LV power monitoring, SCADA/CMS, fire, security and OT networks. Built the quality and commissioning framework, designed the central operations control room, supported the company's US team."
+      "dates": "Jan 2024 – Present",
+      "summary": "Client-side technical authority for controls, ELV and security on a confidential hyperscale data center, from design approvals through commissioning, IST and handover.",
+      "details": [
+        "Technical authority for BMS/BAS and chilled water plant controls, data center liquid cooling (DCLC) controls design, EPMS and HV/LV power monitoring, SCADA/CMS, fire, security, CCTV, access control and OT networks",
+        "Built the controls engineering, quality and commissioning framework: standards, design and submittal reviews, installation QA/QC, FAT, Level 1–5 commissioning, IST, operational readiness and turnover",
+        "Designed the central operations control room and integrated SCADA, CMS, BMS, EPMS, fire and security into one System of Systems",
+        "Reviewed multi-vendor designs and submittals; managed consultants, contractors, integrators and vendors; reported risks and progress to leadership",
+        "Provided remote technical support to the company's US data center team"
+      ]
     },
     {
       "role": "Systems Lead SCADA – IVVQ and T&C (joined as System Engineer – SCADA)",
       "company": "Thales (rail business now Hitachi Rail)",
       "place": "Doha, Qatar",
       "dates": "Feb 2017 – Dec 2023",
-      "text": "Doha Metro Phase 1: 3 lines, 39 stations, 4 depots, main and emergency control centres. SCADA Design Authority responsibilities; led SCADA IVVQ and T&C; integrated 12+ subsystems (signalling, rolling stock, traction power, telecom, PSD, TVS, BACS); 200+ defects closed through the 2019 passenger launch; zero-downtime upgrade of 240 RTUs across 40 live sites; global JIRA product owner for SCADAsoft and P-RTU."
+      "summary": "Doha Metro Phase 1 (3 lines, 39 stations, 4 depots): SCADA Design Authority responsibilities, integration of 12+ subsystems, and testing and commissioning through the 2019 passenger launch.",
+      "details": [
+        "Held SCADA Design Authority responsibilities: interface governance, change and configuration management",
+        "Designed the high-availability OCC/ECC SCADA on VMware virtualised servers with SAN storage, backup and a core and backbone network",
+        "Integrated 12+ subsystems: signalling, CCS, telecom, rolling stock, traction power, PSD, TVS, BACS, AFC, CCTV, Radio/TETRA",
+        "Led the SCADA IVVQ and T&C teams; ran FAT, SAT, SIT and acceptance; drove 200+ defects to closure through the 2019 passenger launch",
+        "Upgraded all 240 RTUs across 40 live sites with zero downtime after finding the root cause of four failed firmware releases",
+        "Became global JIRA product owner for SCADAsoft and P-RTU; supported the Hong Kong and France teams",
+        "Led a client task force for high-profile witness visits, handing over weeks ahead of the planned CHOC/TOC dates",
+        "Recovered a stalled BACS-to-SCADA IEC 104 interface through redundancy, failover and data-sync testing"
+      ]
     },
     {
       "role": "Senior Associate – Engineering (Design & Engineering Manager)",
       "company": "Larsen & Toubro",
-      "place": "Doha",
+      "place": "Doha, Qatar",
       "dates": "Sep 2016 – Feb 2017",
-      "text": "Designed and developed the Doha Metro station BMS/BACS; led interfaces, integration and client design reviews."
+      "summary": "Designed and developed the Doha Metro station BMS/BACS and led its interfaces and integration.",
+      "details": [
+        "Led the onsite Design, Interface and BIM team, reporting to the Head of Engineering and the Project Director",
+        "Designed the BMS/BACS: architecture, I/O and points lists, FLDs and C&E matrices; completed pre-bid engineering for all Phase 1 stations",
+        "Led BMS/BACS interfaces and integration; represented the team in client design reviews; approved shop drawings and submittals"
+      ]
     },
     {
       "role": "Project Manager · Engineering Manager – Hyderabad Metro Control & Automation Systems",
       "company": "Paryana Automation",
       "place": "Hyderabad, India",
       "dates": "Jan 2014 – Aug 2016",
-      "text": "SCADA, PLC and DCS for 28 stations and 2 depots; Bombay Stock Exchange data center upgrade; substation automation; premium retail chain building systems from design to handover."
+      "summary": "Project-managed metro control systems, a stock exchange data center upgrade, substation automation and retail building systems from design to handover.",
+      "details": [
+        "Held the Engineering Manager position for Hyderabad Metro OCC, depot and station SCADA, PLC and DCS (28 stations, 2 depots), including HV and LV power integration",
+        "Owned scope, programme, interfaces, vendors, FAT/SAT, cost estimates and bids",
+        "Delivered the Bombay Stock Exchange data center upgrade and support, and substation automation",
+        "Delivered security, CCTV, access control, IT networks, inventory and POS automation for a premium retail chain's stores and head office",
+        "Delivered GE and Allen-Bradley PLC projects"
+      ]
     },
     {
       "role": "Senior Project Engineer",
       "company": "Microverse Automation",
       "place": "Pune, India",
       "dates": "Jun 2009 – Dec 2013",
-      "text": "Commissioned SCADA and DCS for 150,000+ I/Os at a national heavy water and power plant; automation for oil and gas, power, fertiliser, sugar, edible oil and tyre plants."
+      "summary": "Commissioned SCADA and DCS for 150,000+ I/Os at the Department of Atomic Energy – Heavy Water Plant and Power Plant, Manuguru, and delivered automation for process plants.",
+      "details": [
+        "Commissioned SCADA and DCS for Units 1–3 and the Common Unit, including steam turbine, generator and compressor controls",
+        "Produced ISA instrument datasheets, control panel drawings, BOMs, cable schedules and logic diagrams; ran Pre-FAT, FAT, SAT and commissioning",
+        "End-to-end automation for oil and gas, power, fertiliser, sugar, edible oil and tyre plants"
+      ]
     },
     {
       "role": "Trainee Engineer",
       "company": "TPC Honeywell Automation Solutions",
-      "place": "Pune",
-      "dates": "Jan – Jun 2009",
-      "text": "SCADA development team; PLC and DCS programming; FAT and SAT with the client."
+      "place": "Pune, India",
+      "dates": "Jan 2009 – Jun 2009",
+      "summary": "SCADA development team; PLC and DCS programming; FAT and SAT with the client.",
+      "details": []
     }
   ],
   "projects": [
     { "title": "Hyperscale Data Center (confidential)", "stat": "", "text": "Controls, BMS, EPMS, DCLC, SCADA, ELV and security, from design to handover." },
     { "title": "Doha Metro Phase 1", "stat": "39 stations · 240 RTUs", "text": "OCC/ECC SCADA, integration, V&V, T&C, launch and live upgrades." },
     { "title": "Hyderabad Metro", "stat": "28 stations · 2 depots", "text": "OCC, depot and station SCADA, PLC and DCS." },
-    { "title": "Manuguru Heavy Water & Power Plant", "stat": "150,000+ I/Os", "text": "SCADA/DCS for 150,000+ I/Os, turbine, generator and compressor controls." },
+    { "title": "Department of Atomic Energy – Heavy Water Plant and Power Plant, Manuguru", "stat": "150,000+ I/Os", "text": "SCADA/DCS for 150,000+ I/Os, turbine, generator and compressor controls." },
     { "title": "Bombay Stock Exchange Data Center", "stat": "", "text": "Upgrade and support." }
   ],
   "skills": [

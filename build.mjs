@@ -88,13 +88,16 @@ ${c.site.plausibleDomain ? `<script defer data-domain="${esc(c.site.plausibleDom
 </div></section>
 
 <section id="experience" class="fade"><div class="wrap">
-  <h2>Experience</h2>
+  <div class="sec-head"><h2>Experience</h2><button class="expand-all" type="button" hidden>Expand all</button></div>
   <ol class="timeline">${c.experience.map((e) => `
     <li>
       <p class="when">${esc(e.dates)} · ${esc(e.place)}</p>
       <h3>${esc(e.role)}</h3>
       <p class="org">${esc(e.company)}</p>
-      <p>${esc(e.text)}</p>
+      <p class="sum">${esc(e.summary)}</p>${e.details?.length ? `
+      <details><summary><span class="more">More details ▾</span><span class="less">Show less ▴</span></summary>
+        <ul>${e.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+      </details>` : ""}
     </li>`).join("")}
   </ol>
 </div></section>

@@ -11,6 +11,14 @@ btn.addEventListener("click", () => { root.dataset.theme = isDark() ? "light" : 
 mq.addEventListener("change", syncBtn);
 syncBtn();
 
+// "Expand all" for the experience details; hidden without JS since it needs it.
+const all = document.querySelector(".expand-all"), jobs = [...document.querySelectorAll(".timeline details")];
+const syncAll = () => { const open = jobs.every((d) => d.open); all.textContent = open ? "Collapse all" : "Expand all"; all.setAttribute("aria-expanded", open); };
+all.hidden = false;
+all.addEventListener("click", () => { const open = !jobs.every((d) => d.open); jobs.forEach((d) => (d.open = open)); syncAll(); });
+jobs.forEach((d) => d.addEventListener("toggle", syncAll));
+syncAll();
+
 // Email is stored reversed + base64 so scrapers don't find it; revealed on click.
 document.querySelectorAll(".email").forEach((a) => a.addEventListener("click", (ev) => {
   if (a.dataset.shown) return;
