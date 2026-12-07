@@ -34,6 +34,7 @@ const html = `<!doctype html>
 <meta name="description" content="${esc(c.site.description)}">
 <link rel="canonical" href="${url}">
 <meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="theme-color" content="#0f2a44">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
@@ -55,6 +56,7 @@ ${c.site.plausibleDomain ? `<script defer data-domain="${esc(c.site.plausibleDom
   <div class="wrap nav-in">
     <a class="brand" href="#top">${esc(c.hero.name)}</a>
     <nav aria-label="Sections"><ul>${nav.map((n) => `<li><a href="#${n.toLowerCase()}">${n}</a></li>`).join("")}</ul></nav>
+    <button class="theme" type="button" aria-label="Switch to dark mode">☾</button>
   </div>
 </header>
 <main id="main">
