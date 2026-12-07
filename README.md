@@ -43,11 +43,11 @@ Drop the PDFs into `public/resumes/` with exactly these names (or change `resume
 
 | Button | File |
 |---|---|
-| Data Center (also the hero "Download Resume") | `public/resumes/data-center.pdf` |
+| Data Center | `public/resumes/data-center.pdf` |
 | Rail | `public/resumes/rail.pdf` |
 | SCADA & Controls | `public/resumes/scada-controls.pdf` |
 
-The hero button downloads the first resume in the list; reorder `resumes` to change it.
+The hero "Download Resume" button scrolls to the "Download a resume" list in Contact, where all three are offered.
 
 Photo: `public/profile.jpg` (square, about 480×480). Delete it and the photo slot disappears.
 

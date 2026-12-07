@@ -68,7 +68,7 @@ ${c.site.plausibleDomain ? `<script defer data-domain="${esc(c.site.plausibleDom
       <p class="value">${esc(c.hero.value)}</p>
       <p class="status"><span class="dot" aria-hidden="true"></span>${esc(c.hero.status)}</p>
       <div class="actions">
-        <a class="btn" href="${esc(c.resumes[0].file)}" download>Download Resume</a>
+        <a class="btn" href="#resumes">Download Resume</a>
         <a class="btn btn-ghost" href="${esc(c.contact.linkedin)}" rel="noopener" target="_blank">LinkedIn</a>
       </div>
     </div>
@@ -133,7 +133,7 @@ ${c.site.plausibleDomain ? `<script defer data-domain="${esc(c.site.plausibleDom
     <li><a href="#contact" class="email" data-e="${emailCode}">Show email address</a></li>
     ${c.contact.showPhone && c.contact.phone ? `<li><a href="tel:${esc(c.contact.phone.replace(/\s/g, ""))}">${esc(c.contact.phone)}</a></li>` : ""}
   </ul>
-  <h3 class="group">Download a resume</h3>
+  <h3 class="group" id="resumes">Download a resume</h3>
   <div class="actions">${resumeLinks}</div>
 </div></section>
 </main>
