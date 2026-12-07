@@ -219,8 +219,8 @@
     "phone": ""
   },
   "resumes": [
-    { "label": "Data Center", "file": "resumes/data-center.pdf" },
-    { "label": "Rail", "file": "resumes/rail.pdf" },
-    { "label": "SCADA & Controls", "file": "resumes/scada-controls.pdf" }
+    { "label": "Data Center Systems", "file": "resumes/data-center.pdf" },
+    { "label": "Railway Systems", "file": "resumes/rail.pdf" },
+    { "label": "SCADA & Controls Systems", "file": "resumes/scada-controls.pdf" }
   ]
 }

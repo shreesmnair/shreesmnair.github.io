@@ -43,9 +43,9 @@ Drop the PDFs into `public/resumes/` with exactly these names (or change `resume
 
 | Button | File |
 |---|---|
-| Data Center | `public/resumes/data-center.pdf` |
-| Rail | `public/resumes/rail.pdf` |
-| SCADA & Controls | `public/resumes/scada-controls.pdf` |
+| Data Center Systems | `public/resumes/data-center.pdf` |
+| Railway Systems | `public/resumes/rail.pdf` |
+| SCADA & Controls Systems | `public/resumes/scada-controls.pdf` |
 
 The hero "Download Resume" button scrolls to the "Download a resume" list in Contact, where all three are offered.
 
